@@ -72,8 +72,8 @@ public class Trolley {
                 product.getUnitPrice(),
                 product.getOrderedQuantity()
         );
-        products.add(copy); // product is appended to the end of the trolley
-        Collections.sort(products);
+        products.add(copy); // add a copy so the caller's object isn't modified
+        Collections.sort(products); // keep the trolley ordered by product ID
     }
 
     public ArrayList<Product> getProducts() {
